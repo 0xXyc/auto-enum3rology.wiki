@@ -14,7 +14,7 @@ Please provide me with any feedback possible, it's greatly appreciated.
  - Hints section
 
 # Preview
-<img width="1146" alt="Screenshot 2023-04-20 at 12 36 46 PM" src="https://user-images.githubusercontent.com/42036798/233431485-c5c51257-7b58-4a89-850d-b7c281281c13.png">
+<img width="1128" alt="Screenshot 2023-04-20 at 12 41 30 PM" src="https://user-images.githubusercontent.com/42036798/233432519-bee705f1-2f1c-40dd-abcc-6f7f5d7fb405.png">
 
 # To-Do List
  - `wpscan` capability
