@@ -1,6 +1,6 @@
-Welcome to the auto-enum3rology wiki!
+# Welcome to the auto-enum3rology wiki!
 
-The goal of this script is for it to grow/improve over time, learn more about security tools, and save as much time as possible!
+The motivation for this script is to help others perfect their enumeration as well as enhance mine over time. While also learning more about security tools and save as much time as possible!
 
 Please provide me with any feedback possible, it's greatly appreciated.
 
