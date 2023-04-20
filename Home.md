@@ -5,6 +5,7 @@ The motivation for this script is to help others perfect their enumeration as we
 Please provide me with any feedback possible, it's greatly appreciated.
 
 # Current Capabilities
+ - Implemented logic to handle dependencies
  - UDP and all 65,635 port scan with `nmap`
  - Directory bruteforce with gobuster and `feroxbuster`
  - Subdomain Enumeration with `gobuster dns`
