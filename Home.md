@@ -13,7 +13,7 @@ Please provide me with any feedback possible, it's greatly appreciated.
  - Hints section
 
 # Preview
-<img width="1132" alt="enum3rology" src="https://user-images.githubusercontent.com/42036798/233334740-bf0421f9-b2b6-422a-8728-19037c47f62b.png">
+<img width="1146" alt="Screenshot 2023-04-20 at 12 36 46 PM" src="https://user-images.githubusercontent.com/42036798/233431485-c5c51257-7b58-4a89-850d-b7c281281c13.png">
 
 # To-Do List
  - `wpscan` capability
